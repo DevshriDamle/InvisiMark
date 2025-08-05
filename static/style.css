@@ -1,0 +1,30 @@
+/* static/style.css */
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f7f9fc;
+}
+
+.card {
+    border-radius: 1rem;
+    border: none;
+}
+
+.btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+img {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+input[type="file"] {
+    border: 1px solid #ccc;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+}

@@ -1,0 +1,40 @@
+<!-- templates/detect.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Skin Cancer Detection</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="bg-light">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm sticky-top px-4">
+  <a class="navbar-brand d-flex align-items-center" href="/">
+    <img src="/static/invisimark_logo.png" alt="Logo" width="60" class="me-2">
+    <div>
+      <h3 class="mb-0 fw-bold" style="color: #2A4D69;">InvisiMark</h3>
+      <small class="text-muted" style="font-size: 0.75rem;">Detect Early, Live Longer</small>
+    </div>
+  </a>
+  <div class="ms-auto d-none d-md-block">
+    <span class="text-muted">📧 care@invisimark.ai &nbsp; | &nbsp; ☎️ +91 99999 88888</span>
+  </div>
+</nav>
+    <!-- Main Content -->
+
+  <div class="container py-5">
+    <div class="card shadow p-4">
+      <h2 class="text-center text-primary mb-4">Upload Skin Lesion Image</h2>
+      <p class="text-center text-muted">Submit an image to predict if it is <strong>Benign</strong> or <strong>Malignant</strong>.</p>
+      <form action="/predict" method="POST" enctype="multipart/form-data" class="text-center">
+        <div class="mb-3">
+          <input type="file" name="image" accept="image/*" required class="form-control">
+        </div>
+        <button type="submit" class="btn btn-success">Analyze</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
